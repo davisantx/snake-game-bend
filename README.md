@@ -93,4 +93,3 @@ Para limitar o número de threads de CPU usadas pelo runtime do Bend 2:
 ```
 
 *(Opcional: com Lean `v4.34.0` instalado no `PATH`, também é possível revalidar as provas no kernel provado em Lean via `bend PROOF.bend --verdict`.)*
-# snake-game-bend
